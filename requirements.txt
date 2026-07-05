@@ -1,1 +1,8 @@
-
+Python
+TensorFlow
+Keras
+NumPy
+Pandas
+Scikit-learn
+Streamlit
+Pickle
